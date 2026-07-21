@@ -1,0 +1,30 @@
+body{
+background-color: rgb(21, 255, 0);
+}
+.main{
+position: relative;
+height: 960px;
+width: 300px; /* Обязательно задайте ширину */
+  margin: 0 auto;
+  
+/* border: 1px solid black; */
+}
+.text{
+margin: 50px auto;
+position: absolute;
+bottom: 50%;           
+left: 50%;
+background-color: white;
+/* border-radius: 5px; */
+color: #050000;
+text-align: center;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif    ;
+}
+.experience-text{
+  font-family: monospace;
+  font-size: smaller;
+  color: #ffffffdc;
+  max-width: fit-content;
+  text-shadow: 1px 1px 1px #000000; 
+}
+/* hello im sasha, why are you watching this? */
